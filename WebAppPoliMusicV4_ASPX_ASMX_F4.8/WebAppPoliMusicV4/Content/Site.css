@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    color: #212529;
+    background: #fff;
+    font: 16px/1.5 system-ui, sans-serif;
+}
+
+.container {
+    width: min(100% - 2rem, 960px);
+    margin-inline: auto;
+}
+
+nav {
+    background: #212529;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    padding-block: .7rem;
+}
+
+.navigation a {
+    color: #e9ecef;
+    text-decoration: none;
+}
+
+.navigation a:hover,
+.navigation a:focus-visible {
+    text-decoration: underline;
+}
+
+.navigation .brand {
+    color: #fff;
+    font-size: 1.25rem;
+}
+
+main {
+    padding-block: 1.5rem;
+}
+
+h1 {
+    margin: 0 0 .25rem;
+    font-size: 1.75rem;
+}
+
+main p {
+    margin: 0 0 1rem;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.songs {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.songs th,
+.songs td {
+    padding: .45rem .8rem;
+    border: 1px solid #dee2e6;
+    text-align: left;
+}
+
+.songs th {
+    background: #f5f6f7;
+}
+
+hr {
+    margin-block: 1.25rem;
+    border: 0;
+    border-top: 1px solid #dee2e6;
+}
+
+audio {
+    display: block;
+    width: min(340px, 60vw);
+    height: 42px;
+}
