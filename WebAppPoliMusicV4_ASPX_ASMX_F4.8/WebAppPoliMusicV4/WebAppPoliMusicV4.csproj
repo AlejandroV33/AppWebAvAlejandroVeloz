@@ -30,8 +30,10 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
+    <Reference Include="System.Configuration" />
     <Reference Include="System.Core" />
     <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
     <Reference Include="System.Web" />
     <Reference Include="System.Xml" />
     <Reference Include="System.Runtime.Serialization" />
@@ -46,6 +48,7 @@
     <Content Include="SongFiles\**\*" />
     <Content Include="PlaylistImages\**\*" />
     <Content Include="UserImages\**\*" />
+    <Compile Include="Models\SongModel.cs" />
     <Compile Include="Song.aspx.cs">
       <DependentUpon>Song.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>

@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    background: #fff;
+    color: #212529;
+    font: 16px/1.5 system-ui, sans-serif;
+}
+
+.container {
+    width: min(100% - 2rem, 960px);
+    margin-inline: auto;
+}
+
+nav {
+    background: #212529;
+}
+
+.navigation {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    padding-block: .7rem;
+}
+
+.navigation a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.navigation a:hover,
+.navigation a:focus-visible {
+    text-decoration: underline;
+}
+
+.brand {
+    font-size: 1.25rem;
+}
+
+main {
+    padding-block: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border-bottom: 1px solid #dee2e6;
+    padding: .65rem .75rem;
+    text-align: left;
+}

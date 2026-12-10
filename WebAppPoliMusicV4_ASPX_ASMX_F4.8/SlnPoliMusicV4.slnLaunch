@@ -3,6 +3,10 @@
     "Name": "PoliMusic V4",
     "Projects": [
       {
+        "Path": "WebApiPoliMusicRestXMLV4\\WebApiPoliMusicRestXMLV4.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
         "Path": "WebServicePoliMusicV4\\WebServicePoliMusicV4.csproj",
         "Action": "StartWithoutDebugging"
       },

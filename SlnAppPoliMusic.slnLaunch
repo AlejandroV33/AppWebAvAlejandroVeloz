@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "WebAppPoliMusicV4_ASPX_ASMX_F4.8\\WebApiPoliMusicRestXMLV4\\WebApiPoliMusicRestXMLV4.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "WebAppPoliMusicV4_ASPX_ASMX_F4.8\\WebServicePoliMusicV4\\WebServicePoliMusicV4.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

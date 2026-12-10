@@ -1,0 +1,22 @@
+<%@ Master Language="C#" %>
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%: Page.Title %> | PoliMusic Alejandro.Veloz</title>
+    <link runat="server" rel="stylesheet" href="~/Content/Site.css" />
+</head>
+<body>
+    <nav aria-label="Navegación principal">
+        <div class="container navigation">
+            <a class="brand" href="<%: ResolveUrl("~/") %>">PoliMusic Alejandro.Veloz</a>
+            <a href="<%: ResolveUrl("~/") %>">Inicio</a>
+            <a href="<%: ResolveUrl("~/Help") %>">API</a>
+        </div>
+    </nav>
+    <main class="container">
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </main>
+</body>
+</html>
