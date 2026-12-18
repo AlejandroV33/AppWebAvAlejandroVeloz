@@ -1,0 +1,34 @@
+@MicroserviceSongControllerV5_HostAddress = http://localhost:5187
+
+### Read all
+GET {{MicroserviceSongControllerV5_HostAddress}}/api/songs
+Accept: application/json
+
+### Read one
+GET {{MicroserviceSongControllerV5_HostAddress}}/api/songs/1
+Accept: application/json
+
+### Create
+POST {{MicroserviceSongControllerV5_HostAddress}}/api/songs
+Content-Type: application/json
+
+{
+  "songName": "Sunny",
+  "songPath": "../songFiles/bensound-sunny.mp3",
+  "plays": 0
+}
+
+### Update (replace 1 with the id returned by Create)
+PUT {{MicroserviceSongControllerV5_HostAddress}}/api/songs/1
+Content-Type: application/json
+
+{
+  "songName": "Adventure",
+  "songPath": "../songFiles/bensound-adventure.mp3",
+  "plays": 1
+}
+
+### Delete (replace 999 with the id returned by Create)
+DELETE {{MicroserviceSongControllerV5_HostAddress}}/api/songs/999
+
+###

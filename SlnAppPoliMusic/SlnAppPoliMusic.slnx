@@ -1,1 +1,4 @@
-<Solution />
+<Solution>
+  <Project Path="MicroserviceSongControllerV5/MicroserviceSongControllerV5.csproj" />
+  <Project Path="MicroserviceSongV5/MicroserviceSongV5.csproj" />
+</Solution>
